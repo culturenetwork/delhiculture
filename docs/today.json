@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 6,
   "events": [
     {
       "category": "Museum",
@@ -72,36 +72,8 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-11-28",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/28%20November%202026_Website%20Programme%20Image_1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Gandhi Speaks Today",
-      "url": "https://iicdelhi.in/programmes/gandhi-speaks-today",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-11-28",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/28%20November%202026_Website%20Programme%20Image_2_0.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "The U.S. Midterms: Implications and Complications",
-      "url": "https://iicdelhi.in/programmes/us-midterms-implications-and-complications",
-      "venue": "Conference Room I, IIC main"
-    },
-    {
       "category": "Film",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "description": "",
       "end_date": null,
       "image": null,
@@ -109,38 +81,10 @@
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "Jippie No More",
-      "url": "https://indiahabitat.org/Events_details/1544",
+      "title": "Dodo",
+      "url": "https://indiahabitat.org/Events_details/1546",
       "venue": "Gulmohar"
-    },
-    {
-      "category": "Seminars",
-      "date": "2026-11-28",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/28%20November%202026_Website%20Programme%20Image_3.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "09:30 AM",
-      "title": "One-Day National Seminar on \"The 5th Plenum of the 20th CPC Central Committee: Party, Army, and Governance\"",
-      "url": "https://iicdelhi.in/programmes/one-day-national-seminar-5th-plenum-20th-cpc-central-committee-party-army-and-governance",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Talk & Theatre",
-      "date": "2026-11-28",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Yeh Kaisi Hawa Chali!",
-      "url": "https://indiahabitat.org/Events_details/1545",
-      "venue": "The Theatre"
     }
   ],
-  "generated_at": "2026-11-28"
+  "generated_at": "2026-11-29"
 }
