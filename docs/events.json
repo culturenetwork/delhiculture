@@ -1,5 +1,5 @@
 {
-  "count": 107,
+  "count": 106,
   "events": [
     {
       "category": "Museum",
@@ -70,20 +70,6 @@
       "title": "Mapping Masters of Madras Modern",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/11",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Film",
-      "date": "2026-11-29",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Dodo",
-      "url": "https://indiahabitat.org/Events_details/1546",
-      "venue": "Gulmohar"
     },
     {
       "category": "Book Talk",
@@ -258,20 +244,6 @@
       "date": "2026-12-02",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "European Union Film Festival -India (EUFF) (2nd December)",
-      "url": "https://iicdelhi.in/programmes/european-union-film-festival-india-euff-2nd-december",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_1.png",
       "score": 55,
       "source": "iic",
@@ -280,6 +252,20 @@
       "title": "FILM -Miracle in Antarctica",
       "url": "https://iicdelhi.in/programmes/film-miracle-antarctica",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-02",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/Website%20Programme%20Image_3%20December%202026.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP-  Indian Parliament Shaping Foreign Policy",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-indian-parliament-shaping-foreign-policy",
+      "venue": "Conference Room I, IIC main"
     },
     {
       "category": "Book Talk",
@@ -1500,5 +1486,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-11-29"
+  "generated_at": "2026-11-30"
 }
