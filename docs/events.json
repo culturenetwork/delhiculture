@@ -17,76 +17,6 @@
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-01",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/1%20December%202026_Website%20Programme%20Image_4.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "10:30 AM",
-      "title": "China’s Economic Leverage: Can India and Europe Find Common Ground?",
-      "url": "https://iicdelhi.in/programmes/chinas-economic-leverage-can-india-and-europe-find-common-ground",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-01",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Delhi’s Clean Air Journey: What Has Worked, What Hasn’t, and What Must Change?",
-      "url": "https://indiahabitat.org/Events_details/1557",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-01",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/1%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Reading Latin America: Weaving words into poems\", celebrating the work of Aida Cartagena",
-      "url": "https://iicdelhi.in/programmes/reading-latin-america-weaving-words-poems-celebrating-work-aida-cartagena",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-01",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/1%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "European Union Film Festival -India (EUFF) (1st December)",
-      "url": "https://iicdelhi.in/programmes/european-union-film-festival-india-euff-1st-december",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-01",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/1%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "PERFORMANCE- The Quiet Storm",
-      "url": "https://iicdelhi.in/programmes/performance-quiet-storm",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Book Talk",
       "date": "2026-12-02",
       "description": "",
       "end_date": null,
@@ -212,6 +142,20 @@
       "venue": "C.D. Deshmukh Auditorium, IIC main"
     },
     {
+      "category": "Museum",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": "2026-12-09",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Home Is Where The Heart Is",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
       "category": "Indian Classical",
       "date": "2026-12-04",
       "description": "",
@@ -322,6 +266,34 @@
       "title": "EXHIBITION- SPAND: From the Pulse of Creation to the Wholeness of Being",
       "url": "https://iicdelhi.in/programmes/exhibition-spand-pulse-creation-wholeness-being",
       "venue": "Art Gallery, Kamaladevi Complex, IIC"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-05",
+      "description": "",
+      "end_date": "2026-12-08",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Lines of Flight",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-05",
+      "description": "",
+      "end_date": "2026-12-08",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "The Inner Eye",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -590,20 +562,6 @@
       "venue": "Gulmohar"
     },
     {
-      "category": "Library Programmes",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Wages for Housework: India's Experiment with Unconditional Cash Transfers to Women",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-wages-housework-indias-experiment-unconditional-cash-transfers",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
       "category": "Cultural",
       "date": "2026-12-09",
       "description": "",
@@ -616,6 +574,20 @@
       "title": "IIC WINTER FESTIVAL OF DANCE",
       "url": "https://iicdelhi.in/programmes/iic-winter-festival-dance-1",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-10",
+      "description": "",
+      "end_date": "2026-12-15",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Alchemy of Vermilion",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -658,6 +630,20 @@
       "title": "RASA: The Essence of Dance",
       "url": "https://indiahabitat.org/Events_details/1577",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": "2026-12-16",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Devi",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Film",
@@ -1262,6 +1248,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Cultural",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
+      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
       "category": "Indian Classical",
       "date": "2026-12-26",
       "description": "",
@@ -1374,5 +1374,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-01"
+  "generated_at": "2026-12-02"
 }

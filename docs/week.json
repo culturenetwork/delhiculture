@@ -1,76 +1,6 @@
 {
-  "count": 33,
+  "count": 35,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Dark Patterns: The Hidden Traps of Online Buying",
-      "url": "https://indiahabitat.org/Events_details/1559",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_2.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Ideational Contestation in US-China Relations: From Global Survey Findings to Conceptual Advances",
-      "url": "https://iicdelhi.in/programmes/ideational-contestation-us-china-relations-global-survey-findings-conceptual-advances",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "European Union Film Festival -India (EUFF) (2nd December)",
-      "url": "https://iicdelhi.in/programmes/european-union-film-festival-india-euff-2nd-december",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "FILM -Miracle in Antarctica",
-      "url": "https://iicdelhi.in/programmes/film-miracle-antarctica",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/Website%20Programme%20Image_3%20December%202026.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Indian Parliament Shaping Foreign Policy",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-indian-parliament-shaping-foreign-policy",
-      "venue": "Conference Room I, IIC main"
-    },
     {
       "category": "Book Talk",
       "date": "2026-12-03",
@@ -126,6 +56,20 @@
       "title": "CULTURAL-  Ahaetuki - The Grace of a Master",
       "url": "https://iicdelhi.in/programmes/cultural-ahaetuki-grace-master",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": "2026-12-09",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Home Is Where The Heart Is",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Indian Classical",
@@ -238,6 +182,34 @@
       "title": "EXHIBITION- SPAND: From the Pulse of Creation to the Wholeness of Being",
       "url": "https://iicdelhi.in/programmes/exhibition-spand-pulse-creation-wholeness-being",
       "venue": "Art Gallery, Kamaladevi Complex, IIC"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-05",
+      "description": "",
+      "end_date": "2026-12-08",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Lines of Flight",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-05",
+      "description": "",
+      "end_date": "2026-12-08",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "The Inner Eye",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -462,7 +434,63 @@
       "title": "IIC WINTER FESTIVAL OF MUSIC",
       "url": "https://iicdelhi.in/programmes/iic-winter-festival-music",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-09",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:30 PM",
+      "title": "Flamenco Returns Home - 2026 India–Spain Dual Year",
+      "url": "https://indiahabitat.org/Events_details/1576",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-09",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "10:00 AM",
+      "title": "DIALOGUES IN HEALTH & WELLNESS",
+      "url": "https://iicdelhi.in/programmes/dialogues-health-wellness-1",
+      "venue": "Seminar Rooms 1,2,3"
+    },
+    {
+      "category": "Film",
+      "date": "2026-12-09",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 55,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Man On The Run",
+      "url": "https://indiahabitat.org/Events_details/1575",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Cultural",
+      "date": "2026-12-09",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_2.png",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "05:30 PM",
+      "title": "IIC WINTER FESTIVAL OF DANCE",
+      "url": "https://iicdelhi.in/programmes/iic-winter-festival-dance-1",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2026-12-01"
+  "generated_at": "2026-12-02"
 }

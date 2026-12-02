@@ -1,75 +1,19 @@
 {
-  "count": 59,
+  "count": 57,
   "events": [
     {
-      "category": "Indian Classical",
-      "date": "2026-12-09",
+      "category": "Museum",
+      "date": "2026-12-10",
       "description": "",
-      "end_date": null,
+      "end_date": "2026-12-15",
       "image": null,
-      "score": 80,
-      "source": "ihc",
+      "score": 85,
+      "source": "bikanerhouse",
       "tags": [],
-      "time": "7:30 PM",
-      "title": "Flamenco Returns Home - 2026 India–Spain Dual Year",
-      "url": "https://indiahabitat.org/Events_details/1576",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "10:00 AM",
-      "title": "DIALOGUES IN HEALTH & WELLNESS",
-      "url": "https://iicdelhi.in/programmes/dialogues-health-wellness-1",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Man On The Run",
-      "url": "https://indiahabitat.org/Events_details/1575",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Wages for Housework: India's Experiment with Unconditional Cash Transfers to Women",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-wages-housework-indias-experiment-unconditional-cash-transfers",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_2.png",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "IIC WINTER FESTIVAL OF DANCE",
-      "url": "https://iicdelhi.in/programmes/iic-winter-festival-dance-1",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
+      "time": null,
+      "title": "Alchemy of Vermilion",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -112,6 +56,20 @@
       "title": "RASA: The Essence of Dance",
       "url": "https://indiahabitat.org/Events_details/1577",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": "2026-12-16",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Devi",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Film",
@@ -716,6 +674,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Cultural",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
+      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
       "category": "Indian Classical",
       "date": "2026-12-26",
       "description": "",
@@ -828,5 +800,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-01"
+  "generated_at": "2026-12-02"
 }
