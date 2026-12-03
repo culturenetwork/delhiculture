@@ -1,62 +1,6 @@
 {
-  "count": 57,
+  "count": 54,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": "2026-12-15",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Alchemy of Vermilion",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "MID-YEAR REVIEW OF THE INDIAN ECONOMY 2026-27",
-      "url": "https://iicdelhi.in/programmes/mid-year-review-indian-economy-2026-27",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "MUSIC APPRECIATION PROMOTION -Songs of the Dancing Women",
-      "url": "https://iicdelhi.in/programmes/music-appreciation-promotion-songs-dancing-women",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "RASA: The Essence of Dance",
-      "url": "https://indiahabitat.org/Events_details/1577",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Museum",
       "date": "2026-12-11",
@@ -70,6 +14,20 @@
       "title": "Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "ART MATTERS - Flowing with Ganga",
+      "url": "https://iicdelhi.in/programmes/art-matters-flowing-ganga",
+      "venue": "Seminar Rooms 1,2,3"
     },
     {
       "category": "Film",
@@ -800,5 +758,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-02"
+  "generated_at": "2026-12-03"
 }

@@ -1,5 +1,5 @@
 {
-  "count": 98,
+  "count": 94,
   "events": [
     {
       "category": "Museum",
@@ -14,76 +14,6 @@
       "title": "EXHIBITION   - Seeds of Hope",
       "url": "https://iicdelhi.in/programmes/exhibition-seeds-hope",
       "venue": "Art Gallery, IIC Annexe"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Dark Patterns: The Hidden Traps of Online Buying",
-      "url": "https://indiahabitat.org/Events_details/1559",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_2.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Ideational Contestation in US-China Relations: From Global Survey Findings to Conceptual Advances",
-      "url": "https://iicdelhi.in/programmes/ideational-contestation-us-china-relations-global-survey-findings-conceptual-advances",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "European Union Film Festival -India (EUFF) (2nd December)",
-      "url": "https://iicdelhi.in/programmes/european-union-film-festival-india-euff-2nd-december",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "FILM -Miracle in Antarctica",
-      "url": "https://iicdelhi.in/programmes/film-miracle-antarctica",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/Website%20Programme%20Image_3%20December%202026.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Indian Parliament Shaping Foreign Policy",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-indian-parliament-shaping-foreign-policy",
-      "venue": "Conference Room I, IIC main"
     },
     {
       "category": "Book Talk",
@@ -384,20 +314,6 @@
       "date": "2026-12-07",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Building Brics of New World Order: Beyond North and South",
-      "url": "https://iicdelhi.in/programmes/building-brics-new-world-order-beyond-north-and-south",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-07",
-      "description": "",
-      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-11/7%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 75,
       "source": "iic",
@@ -562,6 +478,20 @@
       "venue": "Gulmohar"
     },
     {
+      "category": "Library Programmes",
+      "date": "2026-12-09",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_1.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP-  Wages for Housework: India's Experiment with Unconditional Cash Transfers to Women",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-wages-housework-indias-experiment-unconditional-cash-transfers",
+      "venue": "Lecture Room I, IIC Annexe"
+    },
+    {
       "category": "Cultural",
       "date": "2026-12-09",
       "description": "",
@@ -644,6 +574,20 @@
       "title": "Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "ART MATTERS - Flowing with Ganga",
+      "url": "https://iicdelhi.in/programmes/art-matters-flowing-ganga",
+      "venue": "Seminar Rooms 1,2,3"
     },
     {
       "category": "Film",
@@ -1374,5 +1318,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-02"
+  "generated_at": "2026-12-03"
 }

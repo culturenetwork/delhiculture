@@ -1,5 +1,5 @@
 {
-  "count": 6,
+  "count": 5,
   "events": [
     {
       "category": "Museum",
@@ -17,74 +17,60 @@
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "description": "",
       "end_date": null,
-      "image": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_3.jpg",
       "score": 75,
-      "source": "ihc",
+      "source": "iic",
       "tags": [],
-      "time": "7:00 PM",
-      "title": "Dark Patterns: The Hidden Traps of Online Buying",
-      "url": "https://indiahabitat.org/Events_details/1559",
-      "venue": "Gulmohar"
+      "time": "06:00 PM",
+      "title": "Safeguarding Education System from Ravages of Artificial Intelligence",
+      "url": "https://iicdelhi.in/programmes/safeguarding-education-system-ravages-artificial-intelligence",
+      "venue": "Conference Room I, IIC main"
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_2.png",
+      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "Ideational Contestation in US-China Relations: From Global Survey Findings to Conceptual Advances",
-      "url": "https://iicdelhi.in/programmes/ideational-contestation-us-china-relations-global-survey-findings-conceptual-advances",
-      "venue": "Lecture Room II, IIC Annexe"
+      "title": "The New Master Plan for Delhi (MPD 2047)",
+      "url": "https://iicdelhi.in/programmes/new-master-plan-delhi-mpd-2047",
+      "venue": "Conference Room II, IIC main"
     },
     {
-      "category": "Film",
-      "date": "2026-12-02",
+      "category": "Book Talk",
+      "date": "2026-12-03",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "European Union Film Festival -India (EUFF) (2nd December)",
-      "url": "https://iicdelhi.in/programmes/european-union-film-festival-india-euff-2nd-december",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-02",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/2%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 55,
+      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_%2B1.jpg",
+      "score": 75,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "FILM -Miracle in Antarctica",
-      "url": "https://iicdelhi.in/programmes/film-miracle-antarctica",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
+      "title": "Wills, Trusts & Inheritance Planning: Securing Your Family's Future",
+      "url": "https://iicdelhi.in/programmes/wills-trusts-inheritance-planning-securing-your-familys-future",
+      "venue": "Lecture Room II, IIC Annexe"
     },
     {
-      "category": "Library Programmes",
-      "date": "2026-12-02",
+      "category": "Cultural",
+      "date": "2026-12-03",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/Website%20Programme%20Image_3%20December%202026.jpg",
+      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Indian Parliament Shaping Foreign Policy",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-indian-parliament-shaping-foreign-policy",
-      "venue": "Conference Room I, IIC main"
+      "title": "CULTURAL-  Ahaetuki - The Grace of a Master",
+      "url": "https://iicdelhi.in/programmes/cultural-ahaetuki-grace-master",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2026-12-02"
+  "generated_at": "2026-12-03"
 }
