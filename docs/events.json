@@ -1,5 +1,5 @@
 {
-  "count": 94,
+  "count": 90,
   "events": [
     {
       "category": "Museum",
@@ -14,62 +14,6 @@
       "title": "EXHIBITION   - Seeds of Hope",
       "url": "https://iicdelhi.in/programmes/exhibition-seeds-hope",
       "venue": "Art Gallery, IIC Annexe"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-03",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Safeguarding Education System from Ravages of Artificial Intelligence",
-      "url": "https://iicdelhi.in/programmes/safeguarding-education-system-ravages-artificial-intelligence",
-      "venue": "Conference Room I, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-03",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "The New Master Plan for Delhi (MPD 2047)",
-      "url": "https://iicdelhi.in/programmes/new-master-plan-delhi-mpd-2047",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-03",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_%2B1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Wills, Trusts & Inheritance Planning: Securing Your Family's Future",
-      "url": "https://iicdelhi.in/programmes/wills-trusts-inheritance-planning-securing-your-familys-future",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-03",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "CULTURAL-  Ahaetuki - The Grace of a Master",
-      "url": "https://iicdelhi.in/programmes/cultural-ahaetuki-grace-master",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
     },
     {
       "category": "Museum",
@@ -308,6 +252,20 @@
       "title": "The IHC Free Book X'Change",
       "url": "https://indiahabitat.org/Events_details/1614",
       "venue": "Near the IHC Information Centre"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-07",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Building Brics of New World Order: Beyond North and South",
+      "url": "https://iicdelhi.in/programmes/building-brics-new-world-order-beyond-north-and-south",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Book Talk",
@@ -1164,20 +1122,6 @@
       "venue": "Art Gallery, IIC Annexe"
     },
     {
-      "category": "Film",
-      "date": "2026-12-24",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film- Fantastic Voyage",
-      "url": "https://iicdelhi.in/programmes/film-fantastic-voyage",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
       "category": "Dance & Music",
       "date": "2026-12-24",
       "description": "",
@@ -1318,5 +1262,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-03"
+  "generated_at": "2026-12-04"
 }

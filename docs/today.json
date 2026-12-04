@@ -1,5 +1,5 @@
 {
-  "count": 5,
+  "count": 8,
   "events": [
     {
       "category": "Museum",
@@ -16,61 +16,103 @@
       "venue": "Art Gallery, IIC Annexe"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-03",
+      "category": "Museum",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": "2026-12-09",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Home Is Where The Heart Is",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-04",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_3.jpg",
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Dhrupad Samaroh",
+      "url": "https://indiahabitat.org/Events_details/1563",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_3.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "Safeguarding Education System from Ravages of Artificial Intelligence",
-      "url": "https://iicdelhi.in/programmes/safeguarding-education-system-ravages-artificial-intelligence",
-      "venue": "Conference Room I, IIC main"
+      "title": "CLEAN AIR DIALOGUES",
+      "url": "https://iicdelhi.in/programmes/clean-air-dialogues-1",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image.jpg",
+      "image": null,
       "score": 75,
-      "source": "iic",
+      "source": "ihc",
       "tags": [],
-      "time": "06:00 PM",
-      "title": "The New Master Plan for Delhi (MPD 2047)",
-      "url": "https://iicdelhi.in/programmes/new-master-plan-delhi-mpd-2047",
-      "venue": "Conference Room II, IIC main"
+      "time": "6:00 PM",
+      "title": "On the World Stage: My Years in Diplomacy",
+      "url": "https://indiahabitat.org/Events_details/1562",
+      "venue": "Gulmohar"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-03",
+      "category": "Library Programmes",
+      "date": "2026-12-04",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_%2B1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Wills, Trusts & Inheritance Planning: Securing Your Family's Future",
-      "url": "https://iicdelhi.in/programmes/wills-trusts-inheritance-planning-securing-your-familys-future",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-03",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/3%20December%202026_Website%20Programme%20Image_2.jpg",
+      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "CULTURAL-  Ahaetuki - The Grace of a Master",
-      "url": "https://iicdelhi.in/programmes/cultural-ahaetuki-grace-master",
+      "title": "BOOK DISCUSSION GROUP  -The Art of Unboxing",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-art-unboxing",
+      "venue": "Lecture Room II, IIC Annexe"
+    },
+    {
+      "category": "Seminars",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_2.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "10:00 AM",
+      "title": "Integrated Brain Health Summit 2026-  Convened by SocioScript",
+      "url": "https://iicdelhi.in/programmes/integrated-brain-health-summit-2026-convened-socioscript",
+      "venue": "Seminar Rooms 1,2,3"
+    },
+    {
+      "category": "Festivals",
+      "date": "2026-12-04",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "09:45 AM",
+      "title": "QUOTES FROM THE EARTH: 2026: FESTIVAL OF ENVIRONMENTAL FILMS: 4 AND 5 DECEMBER 2026",
+      "url": "https://iicdelhi.in/programmes/quotes-earth-2026-festival-environmental-films-4-and-5-december-2026",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2026-12-03"
+  "generated_at": "2026-12-04"
 }

@@ -1,76 +1,6 @@
 {
-  "count": 54,
+  "count": 48,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": "2026-12-16",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Devi",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "ART MATTERS - Flowing with Ganga",
-      "url": "https://iicdelhi.in/programmes/art-matters-flowing-ganga",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Film- The World Is My Home",
-      "url": "https://iicdelhi.in/programmes/film-world-my-home",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "IHC 35mm Film Club Screening. Mahal",
-      "url": "https://indiahabitat.org/Events_details/1553",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/11%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - Space: My Notebook",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-space-my-notebook",
-      "venue": "Conference Room II, IIC main"
-    },
     {
       "category": "Indian Classical",
       "date": "2026-12-12",
@@ -604,20 +534,6 @@
       "venue": "Art Gallery, IIC Annexe"
     },
     {
-      "category": "Film",
-      "date": "2026-12-24",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film- Fantastic Voyage",
-      "url": "https://iicdelhi.in/programmes/film-fantastic-voyage",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
       "category": "Dance & Music",
       "date": "2026-12-24",
       "description": "",
@@ -758,5 +674,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-03"
+  "generated_at": "2026-12-04"
 }
