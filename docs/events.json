@@ -1,5 +1,5 @@
 {
-  "count": 90,
+  "count": 86,
   "events": [
     {
       "category": "Museum",
@@ -28,90 +28,6 @@
       "title": "Home Is Where The Heart Is",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Dhrupad Samaroh",
-      "url": "https://indiahabitat.org/Events_details/1563",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "CLEAN AIR DIALOGUES",
-      "url": "https://iicdelhi.in/programmes/clean-air-dialogues-1",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "On the World Stage: My Years in Diplomacy",
-      "url": "https://indiahabitat.org/Events_details/1562",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP  -The Art of Unboxing",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-art-unboxing",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Seminars",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "10:00 AM",
-      "title": "Integrated Brain Health Summit 2026-  Convened by SocioScript",
-      "url": "https://iicdelhi.in/programmes/integrated-brain-health-summit-2026-convened-socioscript",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Festivals",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/4%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "09:45 AM",
-      "title": "QUOTES FROM THE EARTH: 2026: FESTIVAL OF ENVIRONMENTAL FILMS: 4 AND 5 DECEMBER 2026",
-      "url": "https://iicdelhi.in/programmes/quotes-earth-2026-festival-environmental-films-4-and-5-december-2026",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
     },
     {
       "category": "Museum",
@@ -258,7 +174,7 @@
       "date": "2026-12-07",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/7%20December%202026_Website%20Programme%20Image_3.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
@@ -356,7 +272,7 @@
       "date": "2026-12-08",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
@@ -370,7 +286,7 @@
       "date": "2026-12-08",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/8%20December%202026_Website%20Programme%20Image_1.jpg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
@@ -538,7 +454,7 @@
       "date": "2026-12-11",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
@@ -552,7 +468,7 @@
       "date": "2026-12-11",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 55,
       "source": "iic",
       "tags": [],
@@ -804,7 +720,7 @@
       "date": "2026-12-16",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 55,
       "source": "iic",
       "tags": [],
@@ -902,7 +818,7 @@
       "date": "2026-12-18",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -968,6 +884,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Film Club",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "Film Club Screening-  SOMEPLACE ELSE",
+      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else",
+      "venue": "Lecture Room I, IIC Annexe"
+    },
+    {
       "category": "Cultural",
       "date": "2026-12-19",
       "description": "",
@@ -994,6 +924,20 @@
       "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 2",
       "url": "https://indiahabitat.org/Events_details/1597",
       "venue": "The Theatre"
+    },
+    {
+      "category": "Film Club",
+      "date": "2026-12-20",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:30 PM",
+      "title": "Film Club Screening- SOMEPLACE ELSE",
+      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else-0",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Theatre & Film",
@@ -1262,5 +1206,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-04"
+  "generated_at": "2026-12-05"
 }

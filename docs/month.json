@@ -1,62 +1,6 @@
 {
-  "count": 48,
+  "count": 46,
   "events": [
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "SONGS OF THE SEASON",
-      "url": "https://indiahabitat.org/Events_details/1582",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/12%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "03:00 PM",
-      "title": "Asia on the Move: Histories of Mobility and the Making of Asia",
-      "url": "https://iicdelhi.in/programmes/asia-move-histories-mobility-and-making-asia-1",
-      "venue": "Seminar Rooms 2 and 3"
-    },
-    {
-      "category": "Talk & Theatre",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "From Her Lips To Our Hearts",
-      "url": "https://indiahabitat.org/Events_details/1581",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film & Talk",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "Imperial City of Kanchipuram",
-      "url": "https://indiahabitat.org/Events_details/1580",
-      "venue": "Online"
-    },
     {
       "category": "Indian Classical",
       "date": "2026-12-13",
@@ -216,7 +160,7 @@
       "date": "2026-12-16",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 55,
       "source": "iic",
       "tags": [],
@@ -314,7 +258,7 @@
       "date": "2026-12-18",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -380,6 +324,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Film Club",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "Film Club Screening-  SOMEPLACE ELSE",
+      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else",
+      "venue": "Lecture Room I, IIC Annexe"
+    },
+    {
       "category": "Cultural",
       "date": "2026-12-19",
       "description": "",
@@ -406,6 +364,20 @@
       "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 2",
       "url": "https://indiahabitat.org/Events_details/1597",
       "venue": "The Theatre"
+    },
+    {
+      "category": "Film Club",
+      "date": "2026-12-20",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:30 PM",
+      "title": "Film Club Screening- SOMEPLACE ELSE",
+      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else-0",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Theatre & Film",
@@ -674,5 +646,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-04"
+  "generated_at": "2026-12-05"
 }
