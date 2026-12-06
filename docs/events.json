@@ -1,20 +1,6 @@
 {
-  "count": 86,
+  "count": 83,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-11-28",
-      "description": "Seeds of Hope An Exhibition of Portraits by Meena Laishram Curated by Georgina Maddox",
-      "end_date": "2026-12-05",
-      "image": "https://aws-static.iicdelhi.in/2026-11/28%20November%202026_Website%20Programme%20Image.jpg",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "EXHIBITION   - Seeds of Hope",
-      "url": "https://iicdelhi.in/programmes/exhibition-seeds-hope",
-      "venue": "Art Gallery, IIC Annexe"
-    },
     {
       "category": "Museum",
       "date": "2026-12-04",
@@ -84,34 +70,6 @@
       "title": "The Inner Eye",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-05",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Hindiyaan 2.0: Celebrating Many Languages, One Literary Landscape",
-      "url": "https://indiahabitat.org/Events_details/1565",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-05",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "7th Beyond Borders Film Festival",
-      "url": "https://indiahabitat.org/Events_details/1566",
-      "venue": "Gulmohar"
     },
     {
       "category": "Theatre",
@@ -888,7 +846,7 @@
       "date": "2026-12-19",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%208.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -930,7 +888,7 @@
       "date": "2026-12-20",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%207.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -1206,5 +1164,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-05"
+  "generated_at": "2026-12-06"
 }

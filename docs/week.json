@@ -2,62 +2,6 @@
   "count": 32,
   "events": [
     {
-      "category": "Theatre",
-      "date": "2026-12-06",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 65,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "Main Bhi Bachchan",
-      "url": "https://indiahabitat.org/Events_details/1552",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-06",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "7th Beyond Borders Film Festival",
-      "url": "https://indiahabitat.org/Events_details/1570",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Walk",
-      "date": "2026-12-06",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "8:00 AM",
-      "title": "Habitat Heritage Walk. ‘Afsane Tarane’",
-      "url": "https://indiahabitat.org/Events_details/1568",
-      "venue": "India Habitat Centre"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-06",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "The IHC Free Book X'Change",
-      "url": "https://indiahabitat.org/Events_details/1614",
-      "venue": "Near the IHC Information Centre"
-    },
-    {
       "category": "Book Talk",
       "date": "2026-12-07",
       "description": "",
@@ -448,7 +392,63 @@
       "title": "Imperial City of Kanchipuram",
       "url": "https://indiahabitat.org/Events_details/1580",
       "venue": "Online"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-13",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "10:30 AM",
+      "title": "IHC Morning Ragas",
+      "url": "https://indiahabitat.org/Events_details/1554",
+      "venue": "Amphitheatre"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-13",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Combating War by Art and Poetry",
+      "url": "https://indiahabitat.org/Events_details/1584",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Theatre & Music",
+      "date": "2026-12-13",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:30 PM",
+      "title": "Ek Shaam Rumaani",
+      "url": "https://indiahabitat.org/Events_details/1555",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Walk",
+      "date": "2026-12-13",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "8:00 AM",
+      "title": "Habitat Heritage Walk. ‘Makbara-i-Humayun: Meandering Trails.’",
+      "url": "https://indiahabitat.org/Events_details/1583",
+      "venue": "India Habitat Centre"
     }
   ],
-  "generated_at": "2026-12-05"
+  "generated_at": "2026-12-06"
 }

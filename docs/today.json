@@ -1,20 +1,6 @@
 {
-  "count": 8,
+  "count": 9,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-11-28",
-      "description": "Seeds of Hope An Exhibition of Portraits by Meena Laishram Curated by Georgina Maddox",
-      "end_date": "2026-12-05",
-      "image": "https://aws-static.iicdelhi.in/2026-11/28%20November%202026_Website%20Programme%20Image.jpg",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "EXHIBITION   - Seeds of Hope",
-      "url": "https://iicdelhi.in/programmes/exhibition-seeds-hope",
-      "venue": "Art Gallery, IIC Annexe"
-    },
     {
       "category": "Museum",
       "date": "2026-12-04",
@@ -86,22 +72,22 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-05",
+      "category": "Theatre",
+      "date": "2026-12-06",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 75,
+      "score": 65,
       "source": "ihc",
       "tags": [],
-      "time": "7:00 PM",
-      "title": "Hindiyaan 2.0: Celebrating Many Languages, One Literary Landscape",
-      "url": "https://indiahabitat.org/Events_details/1565",
-      "venue": "The Theatre"
+      "time": "7:30 PM",
+      "title": "Main Bhi Bachchan",
+      "url": "https://indiahabitat.org/Events_details/1552",
+      "venue": "The Stein Auditorium"
     },
     {
       "category": "Film",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "description": "",
       "end_date": null,
       "image": null,
@@ -110,9 +96,37 @@
       "tags": [],
       "time": "7:00 PM",
       "title": "7th Beyond Borders Film Festival",
-      "url": "https://indiahabitat.org/Events_details/1566",
+      "url": "https://indiahabitat.org/Events_details/1570",
       "venue": "Gulmohar"
+    },
+    {
+      "category": "Walk",
+      "date": "2026-12-06",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "8:00 AM",
+      "title": "Habitat Heritage Walk. ‘Afsane Tarane’",
+      "url": "https://indiahabitat.org/Events_details/1568",
+      "venue": "India Habitat Centre"
+    },
+    {
+      "category": "Cultural",
+      "date": "2026-12-06",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "The IHC Free Book X'Change",
+      "url": "https://indiahabitat.org/Events_details/1614",
+      "venue": "Near the IHC Information Centre"
     }
   ],
-  "generated_at": "2026-12-05"
+  "generated_at": "2026-12-06"
 }
