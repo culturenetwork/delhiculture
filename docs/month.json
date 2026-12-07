@@ -1,34 +1,6 @@
 {
-  "count": 42,
+  "count": 40,
   "events": [
-    {
-      "category": "Film",
-      "date": "2026-12-14",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/14%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film- Shankar’s Fairies",
-      "url": "https://iicdelhi.in/programmes/film-shankars-fairies",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-14",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/14%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP  From Vision to Reality: Inspiring Stories of Indian University Founders",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-vision-reality-inspiring-stories-indian-university-founders",
-      "venue": "Conference Room II, IIC main"
-    },
     {
       "category": "Book Talk",
       "date": "2026-12-15",
@@ -590,5 +562,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-06"
+  "generated_at": "2026-12-07"
 }
