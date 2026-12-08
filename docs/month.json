@@ -1,34 +1,6 @@
 {
-  "count": 40,
+  "count": 39,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Unspoken Prayer: The Blessing and Burden of Inheritance",
-      "url": "https://indiahabitat.org/Events_details/1587",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Lalka / The Doll",
-      "url": "https://indiahabitat.org/Events_details/1567",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Book Talk",
       "date": "2026-12-16",
@@ -422,6 +394,20 @@
       "venue": "Art Gallery, IIC Annexe"
     },
     {
+      "category": "Film",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_0.jpg",
+      "score": 55,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "FILM-Fantastic Voyage",
+      "url": "https://iicdelhi.in/programmes/film-fantastic-voyage-0",
+      "venue": "Lecture Room I, IIC Annexe"
+    },
+    {
       "category": "Dance & Music",
       "date": "2026-12-24",
       "description": "",
@@ -562,5 +548,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-07"
+  "generated_at": "2026-12-08"
 }

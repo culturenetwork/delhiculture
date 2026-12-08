@@ -1,62 +1,6 @@
 {
-  "count": 28,
+  "count": 26,
   "events": [
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "An Evening of Hindustani Classical Music",
-      "url": "https://indiahabitat.org/Events_details/1573",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "India and the Changing Global Trade Landscape: Connectivity, Tariffs and Global Value Chains",
-      "url": "https://iicdelhi.in/programmes/india-and-changing-global-trade-landscape-connectivity-tariffs-and-global-value-chains",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Lying in Full Sight/Site: Utterances and Silences of Ananda K. Coomaraswamy",
-      "url": "https://iicdelhi.in/programmes/lying-full-sightsite-utterances-and-silences-ananda-k-coomaraswamy",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/8%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "IIC WINTER FESTIVAL OF MUSIC",
-      "url": "https://iicdelhi.in/programmes/iic-winter-festival-music",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
     {
       "category": "Indian Classical",
       "date": "2026-12-09",
@@ -212,6 +156,20 @@
       "venue": "Seminar Rooms 1,2,3"
     },
     {
+      "category": "Book Talk",
+      "date": "2026-12-11",
+      "description": "A narrative builds up in abstraction through SPAND. It explores the metaphysical relationship between Shiv and Shakti as the complementary and indivisible principles of pure consciousness and creative energy.",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_3.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "04:00 PM",
+      "title": "Story telling",
+      "url": "https://iicdelhi.in/programmes/story-telling",
+      "venue": "Art Gallery, Kamaladevi Complex, IIC"
+    },
+    {
       "category": "Film",
       "date": "2026-12-11",
       "description": "",
@@ -238,20 +196,6 @@
       "title": "IHC 35mm Film Club Screening. Mahal",
       "url": "https://indiahabitat.org/Events_details/1553",
       "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/11%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - Space: My Notebook",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-space-my-notebook",
-      "venue": "Conference Room II, IIC main"
     },
     {
       "category": "Indian Classical",
@@ -392,7 +336,35 @@
       "title": "BOOK DISCUSSION GROUP  From Vision to Reality: Inspiring Stories of Indian University Founders",
       "url": "https://iicdelhi.in/programmes/book-discussion-group-vision-reality-inspiring-stories-indian-university-founders",
       "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-15",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Unspoken Prayer: The Blessing and Burden of Inheritance",
+      "url": "https://indiahabitat.org/Events_details/1587",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Film",
+      "date": "2026-12-15",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 55,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Lalka / The Doll",
+      "url": "https://indiahabitat.org/Events_details/1567",
+      "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-07"
+  "generated_at": "2026-12-08"
 }
