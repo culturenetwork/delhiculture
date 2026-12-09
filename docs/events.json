@@ -1,5 +1,5 @@
 {
-  "count": 74,
+  "count": 69,
   "events": [
     {
       "category": "Museum",
@@ -20,7 +20,7 @@
       "date": "2026-12-05",
       "description": "Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ) An exhibition of paintings by Hukum Lal Verma",
       "end_date": "2026-12-23",
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/23%20December%202026_Website%20Programme%20Image.png",
       "score": 85,
       "source": "iic",
       "tags": [],
@@ -42,90 +42,6 @@
       "title": "EXHIBITION- SPAND: From the Pulse of Creation to the Wholeness of Being",
       "url": "https://iicdelhi.in/programmes/exhibition-spand-pulse-creation-wholeness-being",
       "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-05",
-      "description": "",
-      "end_date": "2026-12-08",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Lines of Flight",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-05",
-      "description": "",
-      "end_date": "2026-12-08",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "The Inner Eye",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "An Evening of Hindustani Classical Music",
-      "url": "https://indiahabitat.org/Events_details/1573",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "India and the Changing Global Trade Landscape: Connectivity, Tariffs and Global Value Chains",
-      "url": "https://iicdelhi.in/programmes/india-and-changing-global-trade-landscape-connectivity-tariffs-and-global-value-chains",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/8%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Lying in Full Sight/Site: Utterances and Silences of Ananda K. Coomaraswamy",
-      "url": "https://iicdelhi.in/programmes/lying-full-sightsite-utterances-and-silences-ananda-k-coomaraswamy",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/8%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "IIC WINTER FESTIVAL OF MUSIC",
-      "url": "https://iicdelhi.in/programmes/iic-winter-festival-music",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
     },
     {
       "category": "Indian Classical",
@@ -322,6 +238,20 @@
       "title": "IHC 35mm Film Club Screening. Mahal",
       "url": "https://indiahabitat.org/Events_details/1553",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/11%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - Space: My Notebook",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-space-my-notebook",
+      "venue": "Conference Room II, IIC main"
     },
     {
       "category": "Indian Classical",
@@ -874,7 +804,7 @@
       "date": "2026-12-24",
       "description": "Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints An exhibition by Ritu Aggarwal Curated by Lubna Sen The exhibition explores the expressive possibilities of lines through geometric forms, architectural structures and optical illusions. Working with char",
       "end_date": "2026-12-30",
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_1.png",
       "score": 85,
       "source": "iic",
       "tags": [],
@@ -1038,5 +968,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-08"
+  "generated_at": "2026-12-09"
 }

@@ -1,90 +1,6 @@
 {
-  "count": 39,
+  "count": 33,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Beyond 1991: India's Next Generation of Economic Reforms",
-      "url": "https://indiahabitat.org/Events_details/1589",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Disaster Management and Response: The Role of Civil Society Organisations",
-      "url": "https://indiahabitat.org/Events_details/1590",
-      "venue": "Casuarina"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Ekam Bharat Season 4. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1588",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film- As Long as Space Remains (A Mandala films with the Dalai lama)",
-      "url": "https://iicdelhi.in/programmes/film-long-space-remains-mandala-films-dalai-lama",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/16%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - Hindutva and Hind Swaraj: History’s Forgotten Doubles.",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-hindutva-and-hind-swaraj-historys-forgotten-doubles",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/16%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Yamuna – Life Eternal",
-      "url": "https://iicdelhi.in/programmes/yamuna-life-eternal",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
     {
       "category": "Book Talk",
       "date": "2026-12-17",
@@ -384,7 +300,7 @@
       "date": "2026-12-24",
       "description": "Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints An exhibition by Ritu Aggarwal Curated by Lubna Sen The exhibition explores the expressive possibilities of lines through geometric forms, architectural structures and optical illusions. Working with char",
       "end_date": "2026-12-30",
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_1.png",
       "score": 85,
       "source": "iic",
       "tags": [],
@@ -548,5 +464,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-08"
+  "generated_at": "2026-12-09"
 }
