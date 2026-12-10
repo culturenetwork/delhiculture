@@ -1,20 +1,6 @@
 {
-  "count": 8,
+  "count": 6,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-04",
-      "description": "",
-      "end_date": "2026-12-09",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Home Is Where The Heart Is",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
     {
       "category": "Museum",
       "date": "2026-12-05",
@@ -44,75 +30,61 @@
       "venue": "Art Gallery, Kamaladevi Complex, IIC"
     },
     {
-      "category": "Indian Classical",
-      "date": "2026-12-09",
+      "category": "Museum",
+      "date": "2026-12-10",
       "description": "",
-      "end_date": null,
+      "end_date": "2026-12-15",
       "image": null,
-      "score": 80,
-      "source": "ihc",
+      "score": 85,
+      "source": "bikanerhouse",
       "tags": [],
-      "time": "7:30 PM",
-      "title": "Flamenco Returns Home - 2026 India–Spain Dual Year",
-      "url": "https://indiahabitat.org/Events_details/1576",
-      "venue": "The Stein Auditorium"
+      "time": null,
+      "title": "Alchemy of Vermilion",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image.jpg",
+      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image.png",
       "score": 75,
       "source": "iic",
       "tags": [],
-      "time": "10:00 AM",
-      "title": "DIALOGUES IN HEALTH & WELLNESS",
-      "url": "https://iicdelhi.in/programmes/dialogues-health-wellness-1",
-      "venue": "Seminar Rooms 1,2,3"
+      "time": "05:30 PM",
+      "title": "MID-YEAR REVIEW OF THE INDIAN ECONOMY 2026-27",
+      "url": "https://iicdelhi.in/programmes/mid-year-review-indian-economy-2026-27",
+      "venue": "Conference Room II, IIC main"
     },
     {
-      "category": "Film",
-      "date": "2026-12-09",
+      "category": "Book Talk",
+      "date": "2026-12-10",
       "description": "",
       "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Man On The Run",
-      "url": "https://indiahabitat.org/Events_details/1575",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
+      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image_1.png",
+      "score": 75,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP-  Wages for Housework: India's Experiment with Unconditional Cash Transfers to Women",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-wages-housework-indias-experiment-unconditional-cash-transfers",
-      "venue": "Lecture Room I, IIC Annexe"
+      "title": "MUSIC APPRECIATION PROMOTION -Songs of the Dancing Women",
+      "url": "https://iicdelhi.in/programmes/music-appreciation-promotion-songs-dancing-women",
+      "venue": "Lecture Room II, IIC Annexe"
     },
     {
-      "category": "Cultural",
-      "date": "2026-12-09",
+      "category": "Dance",
+      "date": "2026-12-10",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/9%20December%202026_Website%20Programme%20Image_2.png",
-      "score": 50,
-      "source": "iic",
+      "image": null,
+      "score": 70,
+      "source": "ihc",
       "tags": [],
-      "time": "05:30 PM",
-      "title": "IIC WINTER FESTIVAL OF DANCE",
-      "url": "https://iicdelhi.in/programmes/iic-winter-festival-dance-1",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
+      "time": "7:00 PM",
+      "title": "RASA: The Essence of Dance",
+      "url": "https://indiahabitat.org/Events_details/1577",
+      "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-09"
+  "generated_at": "2026-12-10"
 }

@@ -1,48 +1,6 @@
 {
-  "count": 33,
+  "count": 31,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-17",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/17%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "Lancet Commission Report on Threats to Global Health in the 21st century: How should India Prepare?",
-      "url": "https://iicdelhi.in/programmes/lancet-commission-report-threats-global-health-21st-century-how-should-india-prepare",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-17",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Of Inhuman Humans and Rational Birds and Beasts: The Moral Ecology of The Mahabharata",
-      "url": "https://indiahabitat.org/Events_details/1592",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-17",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Ekam Bharat Season 4. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1591",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Book Talk",
       "date": "2026-12-18",
@@ -98,6 +56,34 @@
       "title": "From Vulnerability to Community Safety. Rehabilitation and Skill Development of Vulnerable Young Persons (17–20 Years)",
       "url": "https://iicdelhi.in/programmes/vulnerability-community-safety-rehabilitation-and-skill-development-vulnerable-young",
       "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": "2026-12-23",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Drishti",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": "2026-12-21",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "More Fossils On My Sandwich",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Indian Classical",
@@ -338,20 +324,6 @@
       "venue": "The Stein Auditorium"
     },
     {
-      "category": "Cultural",
-      "date": "2026-12-24",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
-      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
       "category": "Indian Classical",
       "date": "2026-12-26",
       "description": "",
@@ -464,5 +436,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-09"
+  "generated_at": "2026-12-10"
 }
