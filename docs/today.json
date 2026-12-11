@@ -1,5 +1,5 @@
 {
-  "count": 6,
+  "count": 9,
   "events": [
     {
       "category": "Museum",
@@ -44,47 +44,89 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-10",
+      "category": "Museum",
+      "date": "2026-12-11",
       "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image.png",
-      "score": 75,
-      "source": "iic",
+      "end_date": "2026-12-16",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
       "tags": [],
-      "time": "05:30 PM",
-      "title": "MID-YEAR REVIEW OF THE INDIAN ECONOMY 2026-27",
-      "url": "https://iicdelhi.in/programmes/mid-year-review-indian-economy-2026-27",
-      "venue": "Conference Room II, IIC main"
+      "time": null,
+      "title": "Devi",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image_1.png",
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 75,
       "source": "iic",
       "tags": [],
       "time": "06:00 PM",
-      "title": "MUSIC APPRECIATION PROMOTION -Songs of the Dancing Women",
-      "url": "https://iicdelhi.in/programmes/music-appreciation-promotion-songs-dancing-women",
-      "venue": "Lecture Room II, IIC Annexe"
+      "title": "ART MATTERS - Flowing with Ganga",
+      "url": "https://iicdelhi.in/programmes/art-matters-flowing-ganga",
+      "venue": "Seminar Rooms 1,2,3"
     },
     {
-      "category": "Dance",
-      "date": "2026-12-10",
+      "category": "Book Talk",
+      "date": "2026-12-11",
+      "description": "A narrative builds up in abstraction through SPAND. It explores the metaphysical relationship between Shiv and Shakti as the complementary and indivisible principles of pure consciousness and creative energy.",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_3.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "04:00 PM",
+      "title": "Story telling",
+      "url": "https://iicdelhi.in/programmes/story-telling",
+      "venue": "Art Gallery, Kamaladevi Complex, IIC"
+    },
+    {
+      "category": "Film",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_2.jpg",
+      "score": 55,
+      "source": "iic",
+      "tags": [],
+      "time": "06:30 PM",
+      "title": "Film- The World Is My Home",
+      "url": "https://iicdelhi.in/programmes/film-world-my-home",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Film",
+      "date": "2026-12-11",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 70,
+      "score": 55,
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "RASA: The Essence of Dance",
-      "url": "https://indiahabitat.org/Events_details/1577",
+      "title": "IHC 35mm Film Club Screening. Mahal",
+      "url": "https://indiahabitat.org/Events_details/1553",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-11",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/11%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - Space: My Notebook",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-space-my-notebook",
+      "venue": "Conference Room II, IIC main"
     }
   ],
-  "generated_at": "2026-12-10"
+  "generated_at": "2026-12-11"
 }

@@ -1,62 +1,6 @@
 {
-  "count": 31,
+  "count": 29,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "The Artist is Always Awake",
-      "url": "https://indiahabitat.org/Events_details/1593",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "An Evening of Indian Classical Music",
-      "url": "https://iicdelhi.in/programmes/evening-indian-classical-music-1",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/18%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP  -Pressed Flowers and Gooseberry Jam: poems",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-pressed-flowers-and-gooseberry-jam-poems",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Seminars",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "10:00 AM",
-      "title": "From Vulnerability to Community Safety. Rehabilitation and Skill Development of Vulnerable Young Persons (17–20 Years)",
-      "url": "https://iicdelhi.in/programmes/vulnerability-community-safety-rehabilitation-and-skill-development-vulnerable-young",
-      "venue": "Conference Room II, IIC main"
-    },
     {
       "category": "Museum",
       "date": "2026-12-19",
@@ -324,6 +268,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Cultural",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
+      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
       "category": "Indian Classical",
       "date": "2026-12-26",
       "description": "",
@@ -364,6 +322,20 @@
       "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
       "url": "https://indiahabitat.org/Events_details/1606",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-27",
+      "description": "",
+      "end_date": "2026-12-30",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Vanvasa",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -436,5 +408,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-10"
+  "generated_at": "2026-12-11"
 }

@@ -1,5 +1,5 @@
 {
-  "count": 65,
+  "count": 66,
   "events": [
     {
       "category": "Museum",
@@ -42,48 +42,6 @@
       "title": "Alchemy of Vermilion",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "05:30 PM",
-      "title": "MID-YEAR REVIEW OF THE INDIAN ECONOMY 2026-27",
-      "url": "https://iicdelhi.in/programmes/mid-year-review-indian-economy-2026-27",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/10%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "MUSIC APPRECIATION PROMOTION -Songs of the Dancing Women",
-      "url": "https://iicdelhi.in/programmes/music-appreciation-promotion-songs-dancing-women",
-      "venue": "Lecture Room II, IIC Annexe"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "RASA: The Essence of Dance",
-      "url": "https://indiahabitat.org/Events_details/1577",
-      "venue": "The Stein Auditorium"
     },
     {
       "category": "Museum",
@@ -338,6 +296,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Museum",
+      "date": "2026-12-16",
+      "description": "",
+      "end_date": "2026-12-22",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Baua Devi",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
       "category": "Book Talk",
       "date": "2026-12-16",
       "description": "",
@@ -476,6 +448,20 @@
       "title": "Ekam Bharat Season 4. Day 2",
       "url": "https://indiahabitat.org/Events_details/1591",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-18",
+      "description": "",
+      "end_date": "2026-12-23",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Dwij",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -800,6 +786,20 @@
       "venue": "The Stein Auditorium"
     },
     {
+      "category": "Cultural",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
+      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
       "category": "Indian Classical",
       "date": "2026-12-26",
       "description": "",
@@ -840,6 +840,20 @@
       "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
       "url": "https://indiahabitat.org/Events_details/1606",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-27",
+      "description": "",
+      "end_date": "2026-12-30",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Vanvasa",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Book Talk",
@@ -912,5 +926,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-10"
+  "generated_at": "2026-12-11"
 }
