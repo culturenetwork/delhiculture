@@ -1,5 +1,5 @@
 {
-  "count": 9,
+  "count": 8,
   "events": [
     {
       "category": "Museum",
@@ -58,75 +58,61 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "ART MATTERS - Flowing with Ganga",
-      "url": "https://iicdelhi.in/programmes/art-matters-flowing-ganga",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-11",
-      "description": "A narrative builds up in abstraction through SPAND. It explores the metaphysical relationship between Shiv and Shakti as the complementary and indivisible principles of pure consciousness and creative energy.",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "04:00 PM",
-      "title": "Story telling",
-      "url": "https://iicdelhi.in/programmes/story-telling",
-      "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/11%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Film- The World Is My Home",
-      "url": "https://iicdelhi.in/programmes/film-world-my-home",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-11",
+      "category": "Indian Classical",
+      "date": "2026-12-12",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 55,
+      "score": 80,
       "source": "ihc",
       "tags": [],
-      "time": "7:00 PM",
-      "title": "IHC 35mm Film Club Screening. Mahal",
-      "url": "https://indiahabitat.org/Events_details/1553",
+      "time": "7:30 PM",
+      "title": "SONGS OF THE SEASON",
+      "url": "https://indiahabitat.org/Events_details/1582",
       "venue": "The Stein Auditorium"
     },
     {
-      "category": "Library Programmes",
-      "date": "2026-12-11",
+      "category": "Book Talk",
+      "date": "2026-12-12",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/11%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
+      "image": "https://aws-static.iicdelhi.in/2026-11/12%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 75,
       "source": "iic",
       "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - Space: My Notebook",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-space-my-notebook",
-      "venue": "Conference Room II, IIC main"
+      "time": "03:00 PM",
+      "title": "Asia on the Move: Histories of Mobility and the Making of Asia",
+      "url": "https://iicdelhi.in/programmes/asia-move-histories-mobility-and-making-asia-1",
+      "venue": "Seminar Rooms 2 and 3"
+    },
+    {
+      "category": "Talk & Theatre",
+      "date": "2026-12-12",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "From Her Lips To Our Hearts",
+      "url": "https://indiahabitat.org/Events_details/1581",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Film & Talk",
+      "date": "2026-12-12",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "6:00 PM",
+      "title": "Imperial City of Kanchipuram",
+      "url": "https://indiahabitat.org/Events_details/1580",
+      "venue": "Online"
     }
   ],
-  "generated_at": "2026-12-11"
+  "generated_at": "2026-12-12"
 }

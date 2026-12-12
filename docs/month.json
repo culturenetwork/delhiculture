@@ -1,90 +1,6 @@
 {
-  "count": 29,
+  "count": 23,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Drishti",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-21",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "More Fossils On My Sandwich",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1595",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Theatre",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 65,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "झड़पें",
-      "url": "https://indiahabitat.org/Events_details/1596",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film Club",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%208.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "Film Club Screening-  SOMEPLACE ELSE",
-      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "IHC Members Meet",
-      "url": "https://indiahabitat.org/Events_details/1594",
-      "venue": "The Habitat Lounge"
-    },
     {
       "category": "Indian Classical",
       "date": "2026-12-20",
@@ -408,5 +324,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-11"
+  "generated_at": "2026-12-12"
 }
