@@ -1,5 +1,5 @@
 {
-  "count": 61,
+  "count": 57,
   "events": [
     {
       "category": "Museum",
@@ -56,62 +56,6 @@
       "title": "Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "SONGS OF THE SEASON",
-      "url": "https://indiahabitat.org/Events_details/1582",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/12%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "03:00 PM",
-      "title": "Asia on the Move: Histories of Mobility and the Making of Asia",
-      "url": "https://iicdelhi.in/programmes/asia-move-histories-mobility-and-making-asia-1",
-      "venue": "Seminar Rooms 2 and 3"
-    },
-    {
-      "category": "Talk & Theatre",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "From Her Lips To Our Hearts",
-      "url": "https://indiahabitat.org/Events_details/1581",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film & Talk",
-      "date": "2026-12-12",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "Imperial City of Kanchipuram",
-      "url": "https://indiahabitat.org/Events_details/1580",
-      "venue": "Online"
     },
     {
       "category": "Indian Classical",
@@ -856,5 +800,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-12"
+  "generated_at": "2026-12-13"
 }
