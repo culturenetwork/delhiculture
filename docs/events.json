@@ -1,5 +1,5 @@
 {
-  "count": 57,
+  "count": 53,
   "events": [
     {
       "category": "Museum",
@@ -56,62 +56,6 @@
       "title": "Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-13",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "10:30 AM",
-      "title": "IHC Morning Ragas",
-      "url": "https://indiahabitat.org/Events_details/1554",
-      "venue": "Amphitheatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-13",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Combating War by Art and Poetry",
-      "url": "https://indiahabitat.org/Events_details/1584",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Theatre & Music",
-      "date": "2026-12-13",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "Ek Shaam Rumaani",
-      "url": "https://indiahabitat.org/Events_details/1555",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Walk",
-      "date": "2026-12-13",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "8:00 AM",
-      "title": "Habitat Heritage Walk. ‘Makbara-i-Humayun: Meandering Trails.’",
-      "url": "https://indiahabitat.org/Events_details/1583",
-      "venue": "India Habitat Centre"
     },
     {
       "category": "Film",
@@ -800,5 +744,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-13"
+  "generated_at": "2026-12-14"
 }
