@@ -1,34 +1,6 @@
 {
-  "count": 27,
+  "count": 30,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Unspoken Prayer: The Blessing and Burden of Inheritance",
-      "url": "https://indiahabitat.org/Events_details/1587",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Lalka / The Doll",
-      "url": "https://indiahabitat.org/Events_details/1567",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Museum",
       "date": "2026-12-16",
@@ -131,7 +103,7 @@
       "category": "Museum",
       "date": "2026-12-17",
       "description": "",
-      "end_date": "2026-12-27",
+      "end_date": "2026-12-21",
       "image": null,
       "score": 85,
       "source": "bikanerhouse",
@@ -378,7 +350,77 @@
       "title": "The Importance of Being Earnest",
       "url": "https://indiahabitat.org/Events_details/1556",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Aarambh",
+      "url": "https://indiahabitat.org/Events_details/1601",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "6:00 PM",
+      "title": "Implications of Trade Agreements and Deals for India's Growth",
+      "url": "https://indiahabitat.org/Events_details/1599",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Dance",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 70,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "19th Guru Debaprasad Nrutya Parampara. Day 1",
+      "url": "https://indiahabitat.org/Events_details/1600",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "04:00 PM",
+      "title": "BOOK DISCUSSION GROUP  Beyond the Language (Vol. III)",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-beyond-language-vol-iii",
+      "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-11/22%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - The Public Interest: Philosophies of the Public Purpose",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-public-interest-philosophies-public-purpose",
+      "venue": "Seminar Rooms 1,2,3"
     }
   ],
-  "generated_at": "2026-12-14"
+  "generated_at": "2026-12-15"
 }
