@@ -1,5 +1,5 @@
 {
-  "count": 51,
+  "count": 48,
   "events": [
     {
       "category": "Museum",
@@ -31,20 +31,6 @@
     },
     {
       "category": "Museum",
-      "date": "2026-12-10",
-      "description": "",
-      "end_date": "2026-12-15",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Alchemy of Vermilion",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
       "date": "2026-12-11",
       "description": "",
       "end_date": "2026-12-16",
@@ -56,34 +42,6 @@
       "title": "Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Unspoken Prayer: The Blessing and Burden of Inheritance",
-      "url": "https://indiahabitat.org/Events_details/1587",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-15",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 55,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Lalka / The Doll",
-      "url": "https://indiahabitat.org/Events_details/1567",
-      "venue": "The Stein Auditorium"
     },
     {
       "category": "Museum",
@@ -98,6 +56,20 @@
       "title": "Baua Devi",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-16",
+      "description": "Vijay Diwas (Victory Day) is observed in India every year on December 16 to mark India's military victory over Pakistan in the 1971 war and the liberation of Bangladesh. On that day in Dhaka, Pakistani forces surrendered, securing Bangladesh’s liberation. Marking its 55th Anniver",
+      "end_date": "2026-12-31",
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 85,
+      "source": "iic",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "Celebrating 55th Anniversary of Vijay Diwas",
+      "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
+      "venue": "Quadrangle garden, IIC main"
     },
     {
       "category": "Book Talk",
@@ -492,20 +464,6 @@
       "venue": "Conference Room II, IIC main"
     },
     {
-      "category": "Library Programmes",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/22%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - The Public Interest: Philosophies of the Public Purpose",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-public-interest-philosophies-public-purpose",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
       "category": "Indian Classical",
       "date": "2026-12-23",
       "description": "",
@@ -716,5 +674,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-15"
+  "generated_at": "2026-12-16"
 }
