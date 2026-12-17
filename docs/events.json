@@ -1,5 +1,5 @@
 {
-  "count": 48,
+  "count": 41,
   "events": [
     {
       "category": "Museum",
@@ -14,34 +14,6 @@
       "title": "Exhibition- Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ)",
       "url": "https://iicdelhi.in/programmes/exhibition-adrishya-yatharth-invisible-reality-adarsaya-yathaaratha",
       "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-05",
-      "description": "SPAND: From the Pulse of Creation to the Wholeness of Being By Sangeeta Gupta An exploration of the subtle rhythms of existence, where the primordial pulse of creation unfolds into the harmony and wholeness of being.",
-      "end_date": "2026-12-16",
-      "image": "https://aws-static.iicdelhi.in/2026-11/5%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "EXHIBITION- SPAND: From the Pulse of Creation to the Wholeness of Being",
-      "url": "https://iicdelhi.in/programmes/exhibition-spand-pulse-creation-wholeness-being",
-      "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-11",
-      "description": "",
-      "end_date": "2026-12-16",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Devi",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
     },
     {
       "category": "Museum",
@@ -62,98 +34,14 @@
       "date": "2026-12-16",
       "description": "Vijay Diwas (Victory Day) is observed in India every year on December 16 to mark India's military victory over Pakistan in the 1971 war and the liberation of Bangladesh. On that day in Dhaka, Pakistani forces surrendered, securing Bangladesh’s liberation. Marking its 55th Anniver",
       "end_date": "2026-12-31",
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_3.jpg",
       "score": 85,
       "source": "iic",
       "tags": [],
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "title": "Celebrating 55th Anniversary of Vijay Diwas",
       "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
       "venue": "Quadrangle garden, IIC main"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Beyond 1991: India's Next Generation of Economic Reforms",
-      "url": "https://indiahabitat.org/Events_details/1589",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Disaster Management and Response: The Role of Civil Society Organisations",
-      "url": "https://indiahabitat.org/Events_details/1590",
-      "venue": "Casuarina"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Ekam Bharat Season 4. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1588",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_2.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film- As Long as Space Remains (A Mandala films with the Dalai lama)",
-      "url": "https://iicdelhi.in/programmes/film-long-space-remains-mandala-films-dalai-lama",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/16%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - Hindutva and Hind Swaraj: History’s Forgotten Doubles.",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-hindutva-and-hind-swaraj-historys-forgotten-doubles",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-16",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/16%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Yamuna – Life Eternal",
-      "url": "https://iicdelhi.in/programmes/yamuna-life-eternal",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
     },
     {
       "category": "Museum",
@@ -272,7 +160,7 @@
       "date": "2026-12-18",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_2.jpg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_2_0.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -454,7 +342,7 @@
       "date": "2026-12-22",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/22%20December%202026_Website%20Programme%20Image_1.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -462,6 +350,20 @@
       "title": "BOOK DISCUSSION GROUP  Beyond the Language (Vol. III)",
       "url": "https://iicdelhi.in/programmes/book-discussion-group-beyond-language-vol-iii",
       "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2026-12-22",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/22%20December%202026_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - The Public Interest: Philosophies of the Public Purpose",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-public-interest-philosophies-public-purpose",
+      "venue": "Seminar Rooms 1,2,3"
     },
     {
       "category": "Indian Classical",
@@ -538,7 +440,7 @@
       "date": "2026-12-24",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_2.jpg",
       "score": 50,
       "source": "iic",
       "tags": [],
@@ -674,5 +576,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-16"
+  "generated_at": "2026-12-17"
 }
