@@ -1,90 +1,6 @@
 {
-  "count": 20,
+  "count": 17,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Drishti",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-21",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "More Fossils On My Sandwich",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1595",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Theatre",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 65,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:30 PM",
-      "title": "झड़पें",
-      "url": "https://indiahabitat.org/Events_details/1596",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film Club",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%208.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "Film Club Screening-  SOMEPLACE ELSE",
-      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Cultural",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "IHC Members Meet",
-      "url": "https://indiahabitat.org/Events_details/1594",
-      "venue": "The Habitat Lounge"
-    },
     {
       "category": "Indian Classical",
       "date": "2026-12-20",
@@ -280,7 +196,49 @@
       "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
       "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-26",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
+      "url": "https://indiahabitat.org/Events_details/1607",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2026-12-26",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1.",
+      "url": "https://indiahabitat.org/Events_details/1608",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Dance & Music",
+      "date": "2026-12-26",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
+      "url": "https://indiahabitat.org/Events_details/1606",
+      "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-18"
+  "generated_at": "2026-12-19"
 }

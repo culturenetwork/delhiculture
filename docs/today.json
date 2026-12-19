@@ -1,5 +1,5 @@
 {
-  "count": 9,
+  "count": 11,
   "events": [
     {
       "category": "Museum",
@@ -72,61 +72,89 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Book Talk",
-      "date": "2026-12-18",
+      "category": "Museum",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": "2026-12-23",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Drishti",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": "2026-12-21",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "More Fossils On My Sandwich",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-19",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 75,
+      "score": 80,
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "The Artist is Always Awake",
-      "url": "https://indiahabitat.org/Events_details/1593",
-      "venue": "Gulmohar"
+      "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 1",
+      "url": "https://indiahabitat.org/Events_details/1595",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Theatre",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 65,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:30 PM",
+      "title": "झड़पें",
+      "url": "https://indiahabitat.org/Events_details/1596",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film Club",
+      "date": "2026-12-19",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%208.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "Film Club Screening-  SOMEPLACE ELSE",
+      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Cultural",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "description": "",
       "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_1.jpg",
+      "image": null,
       "score": 50,
-      "source": "iic",
+      "source": "ihc",
       "tags": [],
-      "time": "06:00 PM",
-      "title": "An Evening of Indian Classical Music",
-      "url": "https://iicdelhi.in/programmes/evening-indian-classical-music-1",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-11/18%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP  -Pressed Flowers and Gooseberry Jam: poems",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-pressed-flowers-and-gooseberry-jam-poems",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Seminars",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/18%20December%202026_Website%20Programme%20Image_2_0.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "10:00 AM",
-      "title": "From Vulnerability to Community Safety. Rehabilitation and Skill Development of Vulnerable Young Persons (17–20 Years)",
-      "url": "https://iicdelhi.in/programmes/vulnerability-community-safety-rehabilitation-and-skill-development-vulnerable-young",
-      "venue": "Conference Room II, IIC main"
+      "time": "6:00 PM",
+      "title": "IHC Members Meet",
+      "url": "https://indiahabitat.org/Events_details/1594",
+      "venue": "The Habitat Lounge"
     }
   ],
-  "generated_at": "2026-12-18"
+  "generated_at": "2026-12-19"
 }
