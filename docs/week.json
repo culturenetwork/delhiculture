@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 19,
   "events": [
     {
       "category": "Indian Classical",
@@ -154,6 +154,24 @@
       "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
       "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2026-12-26",
+      "description": "Sujit Kumar Ojha sings verses of Meera Bai, Surdas, Kabir and other saint-poets, 5:30 to 7 PM. Presented by VNS Foundation as part of the India Biennale '26; entry with the Biennale Pass.",
+      "end_date": null,
+      "image": "images/events/anhad-sujit-kumar-ojha-2026-12-26.jpg",
+      "score": 80,
+      "source": "manual",
+      "tags": [
+        "india-biennale-2026",
+        "bhakti",
+        "vocal"
+      ],
+      "time": "05:30 PM",
+      "title": "Anhad: Timeless Echoes — Sujit Kumar Ojha",
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/corporate-events/delhi/india-biennale-2026",
+      "venue": "Sher Mandal, Purana Qila"
     },
     {
       "category": "Indian Classical",
