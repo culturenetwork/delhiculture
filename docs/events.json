@@ -1,5 +1,5 @@
 {
-  "count": 31,
+  "count": 29,
   "events": [
     {
       "category": "Museum",
@@ -98,48 +98,6 @@
       "title": "More Fossils On My Sandwich",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1597",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film Club",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%207.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Film Club Screening- SOMEPLACE ELSE",
-      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else-0",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Theatre & Film",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "The Importance of Being Earnest",
-      "url": "https://indiahabitat.org/Events_details/1556",
-      "venue": "The Stein Auditorium"
     },
     {
       "category": "Indian Classical",
@@ -438,7 +396,25 @@
       "title": "Navarasa Kalinga Nartana",
       "url": "https://indiahabitat.org/Events_details/1613",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2027-02-25",
+      "description": "A double bill in two halves. Adnan Khan (sitar), Fareed Hasan Khan (vocal), Zargham Akram Khan (tabla) and Manohar Balatchandirane (mridangam), then Pt Ajay Prasanna (bansuri), Pt Debasis Chakroborty (slide guitar), Ustad Akram Khan (tabla) and Aditya Dip (pakhawaj). Register interest; one registration covers both halves.",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "manual",
+      "tags": [
+        "hindustani",
+        "instrumental",
+        "vocal"
+      ],
+      "time": "06:45 PM",
+      "title": "Kala Concert: First Note",
+      "url": "https://kalasudha.com/en-in/event/kala-concert-first-note",
+      "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-20"
+  "generated_at": "2026-12-21"
 }

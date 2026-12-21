@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 7,
   "events": [
     {
       "category": "Museum",
@@ -98,49 +98,7 @@
       "title": "More Fossils On My Sandwich",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Tribute to Late Ustad Naseer Ahmed Khan. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1597",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film Club",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/Artboard%207.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "Film Club Screening- SOMEPLACE ELSE",
-      "url": "https://iicdelhi.in/programmes/film-club-screening-someplace-else-0",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Theatre & Film",
-      "date": "2026-12-20",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "The Importance of Being Earnest",
-      "url": "https://indiahabitat.org/Events_details/1556",
-      "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-20"
+  "generated_at": "2026-12-21"
 }

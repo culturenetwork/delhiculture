@@ -1,20 +1,6 @@
 {
-  "count": 2,
+  "count": 1,
   "events": [
-    {
-      "category": "Music & Dance",
-      "date": "2026-12-28",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Naad Gunjan Festival",
-      "url": "https://indiahabitat.org/Events_details/1612",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Dance",
       "date": "2026-12-29",
@@ -30,5 +16,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-20"
+  "generated_at": "2026-12-21"
 }
