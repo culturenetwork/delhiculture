@@ -1,5 +1,5 @@
 {
-  "count": 27,
+  "count": 22,
   "events": [
     {
       "category": "Museum",
@@ -18,20 +18,6 @@
     {
       "category": "Museum",
       "date": "2026-12-16",
-      "description": "",
-      "end_date": "2026-12-22",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Baua Devi",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-16",
       "description": "Vijay Diwas (Victory Day) is observed in India every year on December 16 to mark India's military victory over Pakistan in the 1971 war and the liberation of Bangladesh. On that day in Dhaka, Pakistani forces surrendered, securing Bangladesh’s liberation. Marking its 55th Anniver",
       "end_date": "2026-12-31",
       "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_3.jpg",
@@ -42,6 +28,20 @@
       "title": "Celebrating 55th Anniversary of Vijay Diwas",
       "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
       "venue": "Quadrangle garden, IIC main"
+    },
+    {
+      "category": "Museum",
+      "date": "2026-12-17",
+      "description": "",
+      "end_date": "2026-12-27",
+      "image": null,
+      "score": 85,
+      "source": "bikanerhouse",
+      "tags": [],
+      "time": null,
+      "title": "Banglar Roop",
+      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
+      "venue": "Bikaner House"
     },
     {
       "category": "Museum",
@@ -70,76 +70,6 @@
       "title": "Drishti",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Aarambh",
-      "url": "https://indiahabitat.org/Events_details/1601",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "6:00 PM",
-      "title": "CANCELLED | Implications of Trade Agreements and Deals for India's Growth",
-      "url": "https://indiahabitat.org/Events_details/1599",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Dance",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 70,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "19th Guru Debaprasad Nrutya Parampara. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1600",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/22%20December%202026_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "04:00 PM",
-      "title": "BOOK DISCUSSION GROUP  Beyond the Language (Vol. III)",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-beyond-language-vol-iii",
-      "venue": "Conference Room II, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2026-12-22",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/22%20December%202026_Website%20Programme%20Image.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP - The Public Interest: Philosophies of the Public Purpose",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-public-interest-philosophies-public-purpose",
-      "venue": "Seminar Rooms 1,2,3"
     },
     {
       "category": "Indian Classical",
@@ -388,5 +318,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-22"
+  "generated_at": "2026-12-23"
 }

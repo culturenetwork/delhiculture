@@ -1,34 +1,6 @@
 {
-  "count": 16,
+  "count": 14,
   "events": [
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-23",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "8th Ibtida Festival. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1603",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Dance & Music",
-      "date": "2026-12-23",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "19th Guru Debaprasad Nrutya Parampara. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1602",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Museum",
       "date": "2026-12-24",
@@ -230,5 +202,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-22"
+  "generated_at": "2026-12-23"
 }
