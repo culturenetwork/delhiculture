@@ -1,20 +1,6 @@
 {
-  "count": 22,
+  "count": 17,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-05",
-      "description": "Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ) An exhibition of paintings by Hukum Lal Verma",
-      "end_date": "2026-12-23",
-      "image": "https://aws-static.iicdelhi.in/2026-12/23%20December%202026_Website%20Programme%20Image.png",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "Exhibition- Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ)",
-      "url": "https://iicdelhi.in/programmes/exhibition-adrishya-yatharth-invisible-reality-adarsaya-yathaaratha",
-      "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
     {
       "category": "Museum",
       "date": "2026-12-16",
@@ -42,62 +28,6 @@
       "title": "Banglar Roop",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Dwij",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Drishti",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-23",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "8th Ibtida Festival. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1603",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Dance & Music",
-      "date": "2026-12-23",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "19th Guru Debaprasad Nrutya Parampara. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1602",
-      "venue": "The Stein Auditorium"
     },
     {
       "category": "Museum",
@@ -318,5 +248,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-23"
+  "generated_at": "2026-12-24"
 }

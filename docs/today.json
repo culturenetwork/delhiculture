@@ -1,20 +1,6 @@
 {
-  "count": 7,
+  "count": 6,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-05",
-      "description": "Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ) An exhibition of paintings by Hukum Lal Verma",
-      "end_date": "2026-12-23",
-      "image": "https://aws-static.iicdelhi.in/2026-12/23%20December%202026_Website%20Programme%20Image.png",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "Exhibition- Adrishya Yatharth – The Invisible Reality (अदृश्य यथार्थ)",
-      "url": "https://iicdelhi.in/programmes/exhibition-adrishya-yatharth-invisible-reality-adarsaya-yathaaratha",
-      "venue": "Art Gallery, Kamaladevi Complex, IIC"
-    },
     {
       "category": "Museum",
       "date": "2026-12-16",
@@ -45,49 +31,35 @@
     },
     {
       "category": "Museum",
-      "date": "2026-12-18",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
+      "date": "2026-12-24",
+      "description": "Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints An exhibition by Ritu Aggarwal Curated by Lubna Sen The exhibition explores the expressive possibilities of lines through geometric forms, architectural structures and optical illusions. Working with char",
+      "end_date": "2026-12-30",
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_1.png",
       "score": 85,
-      "source": "bikanerhouse",
+      "source": "iic",
       "tags": [],
-      "time": null,
-      "title": "Dwij",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
+      "time": "11:00 AM",
+      "title": "Exhibition-Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints",
+      "url": "https://iicdelhi.in/programmes/exhibition-lineitude-exploration-lines-constructed-spaces-and-carbon-imprints",
+      "venue": "Art Gallery, IIC Annexe"
     },
     {
-      "category": "Museum",
-      "date": "2026-12-19",
-      "description": "",
-      "end_date": "2026-12-23",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Drishti",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-23",
+      "category": "Film",
+      "date": "2026-12-24",
       "description": "",
       "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_0.jpg",
+      "score": 55,
+      "source": "iic",
       "tags": [],
-      "time": "7:00 PM",
-      "title": "8th Ibtida Festival. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1603",
-      "venue": "The Theatre"
+      "time": "06:00 PM",
+      "title": "FILM-Fantastic Voyage",
+      "url": "https://iicdelhi.in/programmes/film-fantastic-voyage-0",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Dance & Music",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "description": "",
       "end_date": null,
       "image": null,
@@ -95,10 +67,24 @@
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "19th Guru Debaprasad Nrutya Parampara. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1602",
+      "title": "8th Ibtida Festival​. Day 2​",
+      "url": "https://indiahabitat.org/Events_details/1605",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Cultural",
+      "date": "2026-12-24",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_2.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Swarangan 2026 (स्वरांगन), A Confluence of Maestros, Young Talent and Living Traditions",
+      "url": "https://iicdelhi.in/programmes/swarangan-2026-savaraangana-confluence-maestros-young-talent-and-living-traditions",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2026-12-23"
+  "generated_at": "2026-12-24"
 }
