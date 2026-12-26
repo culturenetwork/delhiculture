@@ -1,66 +1,6 @@
 {
-  "count": 10,
+  "count": 6,
   "events": [
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-26",
-      "description": "Sujit Kumar Ojha sings verses of Meera Bai, Surdas, Kabir and other saint-poets, 5:30 to 7 PM. Presented by VNS Foundation as part of the India Biennale '26; entry with the Biennale Pass.",
-      "end_date": null,
-      "image": "images/events/anhad-sujit-kumar-ojha-2026-12-26.jpg",
-      "score": 80,
-      "source": "manual",
-      "tags": [
-        "india-biennale-2026",
-        "bhakti",
-        "vocal"
-      ],
-      "time": "05:30 PM",
-      "title": "Anhad: Timeless Echoes — Sujit Kumar Ojha",
-      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/corporate-events/delhi/india-biennale-2026",
-      "venue": "Sher Mandal, Purana Qila"
-    },
-    {
-      "category": "Indian Classical",
-      "date": "2026-12-26",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 80,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1607",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-26",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1.",
-      "url": "https://indiahabitat.org/Events_details/1608",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Dance & Music",
-      "date": "2026-12-26",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 1",
-      "url": "https://indiahabitat.org/Events_details/1606",
-      "venue": "The Stein Auditorium"
-    },
     {
       "category": "Museum",
       "date": "2026-12-27",
@@ -146,5 +86,5 @@
       "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-25"
+  "generated_at": "2026-12-26"
 }
