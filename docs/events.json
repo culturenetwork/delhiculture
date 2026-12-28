@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 6,
   "events": [
     {
       "category": "Museum",
@@ -14,20 +14,6 @@
       "title": "Celebrating 55th Anniversary of Vijay Diwas",
       "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
       "venue": "Quadrangle garden, IIC main"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-17",
-      "description": "",
-      "end_date": "2026-12-27",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Banglar Roop",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
     },
     {
       "category": "Museum",
@@ -56,48 +42,6 @@
       "title": "Vanvasa",
       "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
       "venue": "Bikaner House"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2026-12-27",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 2.",
-      "url": "https://indiahabitat.org/Events_details/1611",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Talk & Music",
-      "date": "2026-12-27",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1609",
-      "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Talk & Music",
-      "date": "2026-12-27",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Jashn-e-Adab. 15th Music, Art, Culture and Literature Festival. Day 2",
-      "url": "https://indiahabitat.org/Events_details/1610",
-      "venue": "The Theatre"
     },
     {
       "category": "Music & Dance",
@@ -146,5 +90,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-27"
+  "generated_at": "2026-12-28"
 }
