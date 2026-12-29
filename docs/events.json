@@ -1,5 +1,5 @@
 {
-  "count": 6,
+  "count": 5,
   "events": [
     {
       "category": "Museum",
@@ -44,20 +44,6 @@
       "venue": "Bikaner House"
     },
     {
-      "category": "Music & Dance",
-      "date": "2026-12-28",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 50,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Naad Gunjan Festival",
-      "url": "https://indiahabitat.org/Events_details/1612",
-      "venue": "The Stein Auditorium"
-    },
-    {
       "category": "Dance",
       "date": "2026-12-29",
       "description": "",
@@ -90,5 +76,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-28"
+  "generated_at": "2026-12-29"
 }
