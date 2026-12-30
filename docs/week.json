@@ -1,5 +1,48 @@
 {
-  "count": 0,
-  "events": [],
-  "generated_at": "2026-12-29"
+  "count": 3,
+  "events": [
+    {
+      "category": "Book Talk",
+      "date": "2027-01-04",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/4%20January%202027_Website%20Programme%20Image.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "05:00 PM",
+      "title": "Education in the 21st Century",
+      "url": "https://iicdelhi.in/programmes/education-21st-century",
+      "venue": "Lecture Room II, IIC Annexe"
+    },
+    {
+      "category": "Museum",
+      "date": "2027-01-06",
+      "description": "The exhibition brings together un-staged photographs of everyday life across countries and cultures. Each photograph is a paused heartbeat a fleeting glance on a crowded street, and as the photographer says, “These were the moments, and I happened to be there.”",
+      "end_date": "2027-01-15",
+      "image": "https://aws-static.iicdelhi.in/2026-12/6%20January%202027_Website%20Programme%20Image.jpg",
+      "score": 85,
+      "source": "iic",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "EXHIBITION -The Human Moment",
+      "url": "https://iicdelhi.in/programmes/exhibition-human-moment",
+      "venue": "Art Gallery, IIC Annexe"
+    },
+    {
+      "category": "Library Programmes",
+      "date": "2027-01-06",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/6%20January%202027_Website%20Programme%20Image_1.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "05:30 PM",
+      "title": "BOOK DISCUSSION GROUP-  Ripples in the Ocean: Where Verses Meet Color and Flow",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-ripples-ocean-where-verses-meet-color-and-flow",
+      "venue": "Conference Room I, IIC main"
+    }
+  ],
+  "generated_at": "2026-12-30"
 }
