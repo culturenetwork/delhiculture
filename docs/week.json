@@ -1,6 +1,34 @@
 {
-  "count": 3,
+  "count": 10,
   "events": [
+    {
+      "category": "Book Talk",
+      "date": "2027-01-02",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "On The Threshold (English) and Apne Hisse Ka Aasman (Hindi)",
+      "url": "https://indiahabitat.org/Events_details/1615",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Cultural",
+      "date": "2027-01-03",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 50,
+      "source": "ihc",
+      "tags": [],
+      "time": "11:00 AM",
+      "title": "The IHC Free Book X'Change",
+      "url": "https://indiahabitat.org/Events_details/1616",
+      "venue": "Near the IHC Information Centre"
+    },
     {
       "category": "Book Talk",
       "date": "2027-01-04",
@@ -30,6 +58,34 @@
       "venue": "Art Gallery, IIC Annexe"
     },
     {
+      "category": "Book Talk",
+      "date": "2027-01-06",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "6:00 PM",
+      "title": "Bridging the Gulf: The Remaking of the India-UAE Relationship",
+      "url": "https://indiahabitat.org/Events_details/1617",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Dance",
+      "date": "2027-01-06",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 70,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Trishul Fusion – An Evening of Shared Heritage",
+      "url": "https://indiahabitat.org/Events_details/1618",
+      "venue": "The Stein Auditorium"
+    },
+    {
       "category": "Library Programmes",
       "date": "2027-01-06",
       "description": "",
@@ -42,7 +98,49 @@
       "title": "BOOK DISCUSSION GROUP-  Ripples in the Ocean: Where Verses Meet Color and Flow",
       "url": "https://iicdelhi.in/programmes/book-discussion-group-ripples-ocean-where-verses-meet-color-and-flow",
       "venue": "Conference Room I, IIC main"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2027-01-07",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Reflections on Prakṛti and Puruṣa in Sāṃkhya Philosophy",
+      "url": "https://indiahabitat.org/Events_details/1620",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Dance",
+      "date": "2027-01-07",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 70,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Parampara",
+      "url": "https://indiahabitat.org/Events_details/1619",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Cultural",
+      "date": "2027-01-07",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/7%20January%202027_Website%20Programme%20Image.jpg",
+      "score": 50,
+      "source": "iic",
+      "tags": [],
+      "time": "05:30 PM",
+      "title": "IIC DOUBLE BILL: DANCE & MUSIC RECITALS",
+      "url": "https://iicdelhi.in/programmes/iic-double-bill-dance-music-recitals",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2026-12-30"
+  "generated_at": "2026-12-31"
 }

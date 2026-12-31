@@ -1,5 +1,5 @@
 {
-  "count": 3,
+  "count": 1,
   "events": [
     {
       "category": "Museum",
@@ -14,35 +14,7 @@
       "title": "Celebrating 55th Anniversary of Vijay Diwas",
       "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
       "venue": "Quadrangle garden, IIC main"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-24",
-      "description": "Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints An exhibition by Ritu Aggarwal Curated by Lubna Sen The exhibition explores the expressive possibilities of lines through geometric forms, architectural structures and optical illusions. Working with char",
-      "end_date": "2026-12-30",
-      "image": "https://aws-static.iicdelhi.in/2026-12/24%20December%202026_Website%20Programme%20Image_1.png",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "Exhibition-Line^Itude: An Exploration of Lines, Constructed Spaces and Carbon Imprints",
-      "url": "https://iicdelhi.in/programmes/exhibition-lineitude-exploration-lines-constructed-spaces-and-carbon-imprints",
-      "venue": "Art Gallery, IIC Annexe"
-    },
-    {
-      "category": "Museum",
-      "date": "2026-12-27",
-      "description": "",
-      "end_date": "2026-12-30",
-      "image": null,
-      "score": 85,
-      "source": "bikanerhouse",
-      "tags": [],
-      "time": null,
-      "title": "Vanvasa",
-      "url": "https://bikanerhouse.rajasthan.gov.in/upcoming-events/2026/12",
-      "venue": "Bikaner House"
     }
   ],
-  "generated_at": "2026-12-30"
+  "generated_at": "2026-12-31"
 }
