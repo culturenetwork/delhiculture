@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 13,
   "events": [
     {
       "category": "Book Talk",
@@ -81,7 +81,7 @@
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "Trishul Fusion – An Evening of Shared Heritage",
+      "title": "Trishul Sangam – An Evening of Shared Heritage",
       "url": "https://indiahabitat.org/Events_details/1618",
       "venue": "The Stein Auditorium"
     },
@@ -140,7 +140,49 @@
       "title": "IIC DOUBLE BILL: DANCE & MUSIC RECITALS",
       "url": "https://iicdelhi.in/programmes/iic-double-bill-dance-music-recitals",
       "venue": "C.D. Deshmukh Auditorium, IIC main"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2027-01-08",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/8%20January%202027_Website%20Programme%20Image.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:30 PM",
+      "title": "CLEAN AIR DIALOGUES",
+      "url": "https://iicdelhi.in/programmes/clean-air-dialogues-2",
+      "venue": "Lecture Room I, IIC Annexe"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2027-01-08",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 75,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Empowering Youth Through Green Skill Development and Women’s Entrepreneurship and Livelihoods in the Context of Viksit Bharat @2047",
+      "url": "https://indiahabitat.org/Events_details/1621",
+      "venue": "Gulmohar"
+    },
+    {
+      "category": "Theatre",
+      "date": "2027-01-08",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 65,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "A Face In The Dark...",
+      "url": "https://indiahabitat.org/Events_details/1622",
+      "venue": "The Theatre"
     }
   ],
-  "generated_at": "2026-12-31"
+  "generated_at": "2027-01-01"
 }

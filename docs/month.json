@@ -1,48 +1,6 @@
 {
-  "count": 71,
+  "count": 74,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2027-01-08",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/8%20January%202027_Website%20Programme%20Image.jpg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:30 PM",
-      "title": "CLEAN AIR DIALOGUES",
-      "url": "https://iicdelhi.in/programmes/clean-air-dialogues-2",
-      "venue": "Lecture Room I, IIC Annexe"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2027-01-08",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Empowering Youth Through Green Skill Development and Women’s Entrepreneurship and Livelihoods in the Context of Viksit Bharat @2047",
-      "url": "https://indiahabitat.org/Events_details/1621",
-      "venue": "Gulmohar"
-    },
-    {
-      "category": "Theatre",
-      "date": "2027-01-08",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 65,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "A Face In The Dark...",
-      "url": "https://indiahabitat.org/Events_details/1622",
-      "venue": "The Theatre"
-    },
     {
       "category": "Book Talk",
       "date": "2027-01-09",
@@ -252,6 +210,20 @@
       "title": "Dispatch: Letters To The Living",
       "url": "https://indiahabitat.org/Events_details/1627",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film",
+      "date": "2027-01-12",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_2.png",
+      "score": 55,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Film-Mantra: Sounds into Silence",
+      "url": "https://iicdelhi.in/programmes/film-mantra-sounds-silence",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Library Programmes",
@@ -678,6 +650,20 @@
       "date": "2027-01-23",
       "description": "",
       "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/23%20January%202027_Website%20Programme%20Image_1.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - Hindu Amir of Muslims:  Indigenized Islam from the Indian Ocean Littoral of Malabar",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-hindu-amir-muslims-indigenized-islam-indian-ocean-littoral-malabar",
+      "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2027-01-23",
+      "description": "",
+      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-12/23%20January%202027_Website%20Programme%20Image_3.png",
       "score": 75,
       "source": "iic",
@@ -730,12 +716,12 @@
       "venue": "The Stein Auditorium"
     },
     {
-      "category": "Film",
+      "category": "Film & Talk",
       "date": "2027-01-23",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 55,
+      "score": 50,
       "source": "ihc",
       "tags": [],
       "time": "6:00 PM",
@@ -912,12 +898,12 @@
       "venue": "Gulmohar"
     },
     {
-      "category": "Theatre",
+      "category": "Theatre & Film",
       "date": "2027-01-29",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 65,
+      "score": 50,
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
@@ -994,7 +980,63 @@
       "title": "Masterclass by Werner Herzog",
       "url": "https://indiahabitat.org/Events_details/1654",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Indian Classical",
+      "date": "2027-01-31",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 80,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "An Evening of Hindustani Classical Music",
+      "url": "https://indiahabitat.org/Events_details/1661",
+      "venue": "The Theatre"
+    },
+    {
+      "category": "Film",
+      "date": "2027-01-31",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 55,
+      "source": "ihc",
+      "tags": [],
+      "time": "4:00 PM",
+      "title": "Werner Herzog Retrospective. Ghost Elephants",
+      "url": "https://indiahabitat.org/Events_details/1659",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film",
+      "date": "2027-01-31",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 55,
+      "source": "ihc",
+      "tags": [],
+      "time": "1:00 PM",
+      "title": "Werner Herzog Retrospective. Grizzly Man",
+      "url": "https://indiahabitat.org/Events_details/1658",
+      "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film",
+      "date": "2027-01-31",
+      "description": "",
+      "end_date": null,
+      "image": null,
+      "score": 55,
+      "source": "ihc",
+      "tags": [],
+      "time": "7:00 PM",
+      "title": "Werner Herzog Retrospective. Nosferatu The Vampyre",
+      "url": "https://indiahabitat.org/Events_details/1660",
+      "venue": "The Stein Auditorium"
     }
   ],
-  "generated_at": "2026-12-31"
+  "generated_at": "2027-01-01"
 }

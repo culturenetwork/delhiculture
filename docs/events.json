@@ -1,20 +1,6 @@
 {
-  "count": 88,
+  "count": 89,
   "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-16",
-      "description": "Vijay Diwas (Victory Day) is observed in India every year on December 16 to mark India's military victory over Pakistan in the 1971 war and the liberation of Bangladesh. On that day in Dhaka, Pakistani forces surrendered, securing Bangladesh’s liberation. Marking its 55th Anniver",
-      "end_date": "2026-12-31",
-      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "12:00 PM",
-      "title": "Celebrating 55th Anniversary of Vijay Diwas",
-      "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
-      "venue": "Quadrangle garden, IIC main"
-    },
     {
       "category": "Book Talk",
       "date": "2027-01-02",
@@ -95,7 +81,7 @@
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
-      "title": "Trishul Fusion – An Evening of Shared Heritage",
+      "title": "Trishul Sangam – An Evening of Shared Heritage",
       "url": "https://indiahabitat.org/Events_details/1618",
       "venue": "The Stein Auditorium"
     },
@@ -406,6 +392,20 @@
       "title": "Dispatch: Letters To The Living",
       "url": "https://indiahabitat.org/Events_details/1627",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film",
+      "date": "2027-01-12",
+      "description": "",
+      "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_2.png",
+      "score": 55,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "Film-Mantra: Sounds into Silence",
+      "url": "https://iicdelhi.in/programmes/film-mantra-sounds-silence",
+      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Library Programmes",
@@ -832,6 +832,20 @@
       "date": "2027-01-23",
       "description": "",
       "end_date": null,
+      "image": "https://aws-static.iicdelhi.in/2026-12/23%20January%202027_Website%20Programme%20Image_1.jpg",
+      "score": 75,
+      "source": "iic",
+      "tags": [],
+      "time": "06:00 PM",
+      "title": "BOOK DISCUSSION GROUP - Hindu Amir of Muslims:  Indigenized Islam from the Indian Ocean Littoral of Malabar",
+      "url": "https://iicdelhi.in/programmes/book-discussion-group-hindu-amir-muslims-indigenized-islam-indian-ocean-littoral-malabar",
+      "venue": "Conference Room II, IIC main"
+    },
+    {
+      "category": "Book Talk",
+      "date": "2027-01-23",
+      "description": "",
+      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-12/23%20January%202027_Website%20Programme%20Image_3.png",
       "score": 75,
       "source": "iic",
@@ -884,12 +898,12 @@
       "venue": "The Stein Auditorium"
     },
     {
-      "category": "Film",
+      "category": "Film & Talk",
       "date": "2027-01-23",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 55,
+      "score": 50,
       "source": "ihc",
       "tags": [],
       "time": "6:00 PM",
@@ -1066,12 +1080,12 @@
       "venue": "Gulmohar"
     },
     {
-      "category": "Theatre",
+      "category": "Theatre & Film",
       "date": "2027-01-29",
       "description": "",
       "end_date": null,
       "image": null,
-      "score": 65,
+      "score": 50,
       "source": "ihc",
       "tags": [],
       "time": "7:00 PM",
@@ -1238,5 +1252,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2026-12-31"
+  "generated_at": "2027-01-01"
 }

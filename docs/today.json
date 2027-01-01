@@ -1,20 +1,5 @@
 {
-  "count": 1,
-  "events": [
-    {
-      "category": "Museum",
-      "date": "2026-12-16",
-      "description": "Vijay Diwas (Victory Day) is observed in India every year on December 16 to mark India's military victory over Pakistan in the 1971 war and the liberation of Bangladesh. On that day in Dhaka, Pakistani forces surrendered, securing Bangladesh’s liberation. Marking its 55th Anniver",
-      "end_date": "2026-12-31",
-      "image": "https://aws-static.iicdelhi.in/2026-12/16%20December%202026_Website%20Programme%20Image_3.jpg",
-      "score": 85,
-      "source": "iic",
-      "tags": [],
-      "time": "12:00 PM",
-      "title": "Celebrating 55th Anniversary of Vijay Diwas",
-      "url": "https://iicdelhi.in/programmes/celebrating-55th-anniversary-vijay-diwas",
-      "venue": "Quadrangle garden, IIC main"
-    }
-  ],
-  "generated_at": "2026-12-31"
+  "count": 0,
+  "events": [],
+  "generated_at": "2027-01-01"
 }
