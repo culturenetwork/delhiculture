@@ -1,48 +1,6 @@
 {
-  "count": 74,
+  "count": 70,
   "events": [
-    {
-      "category": "Book Talk",
-      "date": "2027-01-09",
-      "description": "",
-      "end_date": null,
-      "image": null,
-      "score": 75,
-      "source": "ihc",
-      "tags": [],
-      "time": "7:00 PM",
-      "title": "Kaal-Akaal: Of Timeless and Timelessness",
-      "url": "https://indiahabitat.org/Events_details/1623",
-      "venue": "The Theatre"
-    },
-    {
-      "category": "Film",
-      "date": "2027-01-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/9%20January%202027_Website%20Programme%20Image.jpg",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "11:00 AM",
-      "title": "FILM-Zacharia",
-      "url": "https://iicdelhi.in/programmes/film-zacharia",
-      "venue": "C.D. Deshmukh Auditorium, IIC main"
-    },
-    {
-      "category": "Library Programmes",
-      "date": "2027-01-09",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/9%20January%202027_Website%20Programme%20Image_1.jpg",
-      "score": 50,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "BOOK DISCUSSION GROUP  -An Artwork a Day: The Arts in Health and Wellbeing",
-      "url": "https://iicdelhi.in/programmes/book-discussion-group-artwork-day-arts-health-and-wellbeing",
-      "venue": "Conference Room II, IIC main"
-    },
     {
       "category": "Museum",
       "date": "2027-01-10",
@@ -132,20 +90,6 @@
       "date": "2027-01-12",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "ART MATTERS -A Form Still Answering",
-      "url": "https://iicdelhi.in/programmes/art-matters-form-still-answering",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2027-01-12",
-      "description": "",
-      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_3.png",
       "score": 75,
       "source": "iic",
@@ -210,20 +154,6 @@
       "title": "Dispatch: Letters To The Living",
       "url": "https://indiahabitat.org/Events_details/1627",
       "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film",
-      "date": "2027-01-12",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_2.png",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film-Mantra: Sounds into Silence",
-      "url": "https://iicdelhi.in/programmes/film-mantra-sounds-silence",
-      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Library Programmes",
@@ -1036,7 +966,21 @@
       "title": "Werner Herzog Retrospective. Nosferatu The Vampyre",
       "url": "https://indiahabitat.org/Events_details/1660",
       "venue": "The Stein Auditorium"
+    },
+    {
+      "category": "Film",
+      "date": "2027-02-01",
+      "description": "",
+      "end_date": null,
+      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
+      "score": 55,
+      "source": "iic",
+      "tags": [],
+      "time": "09:30 AM",
+      "title": "FILMIT India: INTACH Children’s Film Festival",
+      "url": "https://iicdelhi.in/programmes/filmit-india-intach-childrens-film-festival-0",
+      "venue": "C.D. Deshmukh Auditorium, IIC main"
     }
   ],
-  "generated_at": "2027-01-01"
+  "generated_at": "2027-01-02"
 }

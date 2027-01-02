@@ -1,5 +1,5 @@
 {
-  "count": 89,
+  "count": 87,
   "events": [
     {
       "category": "Book Talk",
@@ -314,20 +314,6 @@
       "date": "2027-01-12",
       "description": "",
       "end_date": null,
-      "image": "https://iicdelhi.in/themes/custom/quokka/img/default/horizontal.jpeg",
-      "score": 75,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "ART MATTERS -A Form Still Answering",
-      "url": "https://iicdelhi.in/programmes/art-matters-form-still-answering",
-      "venue": "Seminar Rooms 1,2,3"
-    },
-    {
-      "category": "Book Talk",
-      "date": "2027-01-12",
-      "description": "",
-      "end_date": null,
       "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_3.png",
       "score": 75,
       "source": "iic",
@@ -392,20 +378,6 @@
       "title": "Dispatch: Letters To The Living",
       "url": "https://indiahabitat.org/Events_details/1627",
       "venue": "The Stein Auditorium"
-    },
-    {
-      "category": "Film",
-      "date": "2027-01-12",
-      "description": "",
-      "end_date": null,
-      "image": "https://aws-static.iicdelhi.in/2026-12/12%20January%202027_Website%20Programme%20Image_2.png",
-      "score": 55,
-      "source": "iic",
-      "tags": [],
-      "time": "06:00 PM",
-      "title": "Film-Mantra: Sounds into Silence",
-      "url": "https://iicdelhi.in/programmes/film-mantra-sounds-silence",
-      "venue": "Lecture Room I, IIC Annexe"
     },
     {
       "category": "Library Programmes",
@@ -1252,5 +1224,5 @@
       "venue": "Main Auditorium, Shri Ram Centre, Mandi House"
     }
   ],
-  "generated_at": "2027-01-01"
+  "generated_at": "2027-01-02"
 }
